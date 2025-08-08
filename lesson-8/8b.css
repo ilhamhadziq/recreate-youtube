@@ -1,0 +1,12 @@
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    width: 210px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: justify;
+}
+button{
+    vertical-align: middle;
+    margin-left: 10px;
+    display: inline-block;
+}
