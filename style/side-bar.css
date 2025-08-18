@@ -1,0 +1,32 @@
+.side-bar{
+    position: fixed;
+    top: 55px;
+    bottom: 0;
+    left: 0;
+    width: 70px;
+    background-color: white;
+    z-index: 200;
+    padding-top: 5px;
+}
+.side-buttom{
+    width: 100%;
+    height: 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 4px;
+}
+.side-buttom:hover{
+    background-color:rgb(214, 214, 214);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.side-buttom img{
+    height: 24px;
+}
+.side-buttom div{
+    margin-top: 8px;
+    font-family: Roboto, Arial;
+    font-size: 10px;
+}
